@@ -2,14 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.waypostdata/b2b-data-tools",
   "title": "Waypost Data: B2B data tools",
-  "description": "Business emails, US leads, no-website leads, tech stacks, company data and brand visibility in AI.",
-  "version": "1.2.0",
+  "description": "B2B emails, US leads, leads by tech, no-website leads, tech stacks, company data and AI visibility.",
+  "version": "1.3.0",
   "websiteUrl": "https://waypostdata.com",
   "repository": { "url": "https://github.com/waypost-data/business-leads-mcp", "source": "github" },
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=waypost-data/website-contact-finder,waypost-data/us-business-leads,waypost-data/businesses-without-websites,waypost-data/tech-stack-lookup,waypost-data/company-website-enricher,waypost-data/ai-visibility-tracker",
+      "url": "https://mcp.apify.com/?tools=waypost-data/website-contact-finder,waypost-data/us-business-leads,waypost-data/businesses-without-websites,waypost-data/business-leads-by-technology,waypost-data/tech-stack-lookup,waypost-data/company-website-enricher,waypost-data/ai-visibility-tracker",
       "headers": [
         { "name": "Authorization", "description": "Bearer <your Apify API token>. Clients with OAuth can sign in to Apify instead.", "isRequired": false, "isSecret": true }
       ]
